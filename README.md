@@ -352,8 +352,8 @@ built to show:
 ## Who built this
 
 Built by **Peter Hanselmann** — a Chicago-based finance and accounting
-professional with a private-equity background, including Kirkland & Ellis and
-Kinzie Capital Partners. All code, data, and analysis in this repo are his
+professional with a private-equity background, including a global
+professional services firm and Kinzie Capital Partners. All code, data, and analysis in this repo are his
 own.
 
 ---
